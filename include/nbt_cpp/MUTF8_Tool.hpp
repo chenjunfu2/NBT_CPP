@@ -54,8 +54,13 @@ namespace MUTF8_Tool_Internal
 		return { ArrayData.data(), ArrayData.size() };
 	}
 
-///@cond
-	//编译期判断两数组是否一致
+	/// @brief 编译期判断两个字符数组（通常为字符串字面量）是否完全一致
+	/// @tparam N 第一个数组的长度
+	/// @tparam M 第二个数组的长度
+	/// @param[in] a 第一个数组
+	/// @param[in] b 第二个数组
+	/// @return 两数组长度相同且逐元素相等时返回 true，否则返回 false
+	/// @note 仅编译期求值
 	template<std::size_t N, std::size_t M>
 	consteval bool IsSame(const unsigned char(&a)[N], const unsigned char(&b)[M])
 	{
@@ -75,7 +80,14 @@ namespace MUTF8_Tool_Internal
 		return true;
 	}
 
-	//编译期判断两个std array是否一致
+	/// @brief 编译期判断两个 std::array 是否完全一致
+	/// @tparam T 元素类型
+	/// @tparam N 第一个数组的长度
+	/// @tparam M 第二个数组的长度
+	/// @param[in] a 第一个数组
+	/// @param[in] b 第二个数组
+	/// @return 两数组长度相同且逐元素相等时返回 true，否则返回 false
+	/// @note 仅编译期求值
 	template<typename T, std::size_t N, std::size_t M>
 	consteval bool IsSame(const std::array<T, N> &a, const std::array<T, M> &b)
 	{
@@ -95,10 +107,15 @@ namespace MUTF8_Tool_Internal
 		return true;
 	}
 
-	//确定char是否大概率等效于utf8
+	///@cond
 	using UCARR = unsigned char[];
+	///@endcond
+
+	/// @brief 探测当前编译器下 char 字符串字面量中的 Unicode 转义是否大概率按 UTF-8 编码
+	/// @note 执行字符集由实现定义，标准不保证为 UTF-8，此常量用于“大概率”判断。
+	///       探测方法：将 "A\u00E9\u4E2D\U0001F600" 与其 UTF-8 预期字节序列逐字节比较；
+	///       若完全一致，则基本可认为本编译器的窄字符串字面量为 UTF-8 编码。
 	inline constexpr bool kLiteralIsUTF8 = IsSame(UCARR{ "A\u00E9\u4E2D\U0001F600" }, UCARR{ 0x41, 0xC3, 0xA9, 0xE4, 0xB8, 0xAD, 0xF0, 0x9F, 0x98, 0x80, 0x00 });
-///@endcond
 }
 
 /// @brief 默认的M-UTF-8字符类型
