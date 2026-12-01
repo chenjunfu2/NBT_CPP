@@ -55,15 +55,16 @@ namespace MUTF8_Tool_Internal
 	}
 
 ///@cond
+	//编译期判断两数组是否一致
 	template<std::size_t N, std::size_t M>
-	consteval bool Same(const unsigned char(&a)[N], const unsigned char(&b)[M])
+	consteval bool IsSame(const unsigned char(&a)[N], const unsigned char(&b)[M])
 	{
 		if (N != M)
 		{
 			return false;
 		}
 
-		for (std::size_t i = 0; i < N; ++i)
+		for (size_t i = 0; i < N; ++i)
 		{
 			if (a[i] != b[i])
 			{
@@ -74,8 +75,29 @@ namespace MUTF8_Tool_Internal
 		return true;
 	}
 
+	//编译期判断两个std array是否一致
+	template<typename T, std::size_t N, std::size_t M>
+	consteval bool IsSame(const std::array<T, N> &a, const std::array<T, M> &b)
+	{
+		if (N != M)
+		{
+			return false;
+		}
+
+		for (size_t i = 0; i < N; ++i)
+		{
+			if (a[i] != b[i])
+			{
+				return false;
+			}
+		}
+
+		return true;
+	}
+
+	//确定char是否大概率等效于utf8
 	using UCARR = unsigned char[];
-	inline constexpr bool kLiteralIsUTF8 = Same(UCARR{ "A\u00E9\u4E2D\U0001F600" }, UCARR{ 0x41, 0xC3, 0xA9, 0xE4, 0xB8, 0xAD, 0xF0, 0x9F, 0x98, 0x80, 0x00 });
+	inline constexpr bool kLiteralIsUTF8 = IsSame(UCARR{ "A\u00E9\u4E2D\U0001F600" }, UCARR{ 0x41, 0xC3, 0xA9, 0xE4, 0xB8, 0xAD, 0xF0, 0x9F, 0x98, 0x80, 0x00 });
 ///@endcond
 }
 
@@ -1351,11 +1373,10 @@ public:
 /// @note 返回值为 prvalue，如需长期保存请拷贝到变量；若需要静态存储的视图，请使用 operator""_mu8
 /// @warning MSVC 19.33（VS2022 17.3）之前的版本对类类型 NTTP 仅按字节判等，内容相同的 "..." 与 u8"..." 会错误地共用同一特化
 /// @code
-/// constexpr auto a = u8"中文\0"_raw;	// std::array<..., N>
-/// constexpr auto b = u"中文"_raw;
+/// constexpr auto a = u8"中文"_mu8raw;
 /// @endcode
 template<MUTF8_Tool_Internal::StringLiteral S>
-consteval auto operator""_raw(void)
+consteval auto operator""_mu8raw(void)
 {
 	using CT = typename std::remove_cvref_t<decltype(S)>::Super::value_type;
 	if constexpr (std::same_as<CT, char16_t>)
