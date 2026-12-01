@@ -317,10 +317,10 @@ int main(void)
 	printf("TestU16ToMU8 | TestMU8ToU16\n");
 
 	//方便宏与运算符测试
-	static_assert(MUTF8_Tool_Internal::IsSame(u8"test"_mu8raw, U8TOMU8RAW(u8"test")), "");
-	static_assert(u8"test"_mu8 == U8TOMU8STR(u8"test"), "");
-	static_assert(MUTF8_Tool_Internal::IsSame(u"test"_mu8raw, U16TOMU8RAW(u"test")), "");
-	static_assert(u"test"_mu8raw == U16TOMU8RAW(u"test"), "");
+	static_assert(MUTF8_Tool_Internal::IsSame(u8"test0"_mu8raw, U8TOMU8RAW(u8"test0")), "test0");
+	static_assert(u8"test1"_mu8 == U8TOMU8STR(u8"test1"), "test1");
+	static_assert(MUTF8_Tool_Internal::IsSame(u"test2"_mu8raw, U16TOMU8RAW(u"test2")), "test2");
+	static_assert(u"test3"_mu8raw == U16TOMU8RAW(u"test3"), "test3");
 
 	return 0;
 }
