@@ -26,8 +26,9 @@ var searchData=
   ['islong_23',['IsLong',['../classNBT__Node.html#abdafa1efef950cf866e914212d4bdc61',1,'NBT_Node::IsLong()'],['../classNBT__Node__View.html#a26d7dedb52970b930b088a54dadaa854',1,'NBT_Node_View::IsLong()']]],
   ['islongarray_24',['IsLongArray',['../classNBT__Node.html#a53a7381c74da11e2cda75bcc5751d1a1',1,'NBT_Node::IsLongArray()'],['../classNBT__Node__View.html#a0d48b6b245e71d0a495a92e573008967',1,'NBT_Node_View::IsLongArray()']]],
   ['isnumerictag_25',['IsNumericTag',['../classNBT__Type.html#aafd30262d53d64fa3e9c0d72caaaca4b',1,'NBT_Type']]],
-  ['isshort_26',['IsShort',['../classNBT__Node.html#a7157a6e1967fd7f2b5576fb87420054c',1,'NBT_Node::IsShort()'],['../classNBT__Node__View.html#af53210ce1005613509394354f308d990',1,'NBT_Node_View::IsShort()']]],
-  ['isstring_27',['IsString',['../classNBT__Node.html#ab33efd22909082bdbbf56b49228fff8c',1,'NBT_Node::IsString()'],['../classNBT__Node__View.html#a8fcd06233df8347f8147fc55c050f0ca',1,'NBT_Node_View::IsString()']]],
-  ['isstringtag_28',['IsStringTag',['../classNBT__Type.html#a880769f561cc2874f9b6f6653945237e',1,'NBT_Type']]],
-  ['iszlib_29',['IsZlib',['../classNBT__IO.html#aac207e7431c4130f085b4e650b9e458c',1,'NBT_IO']]]
+  ['issame_26',['IsSame',['../namespaceMUTF8__Tool__Internal.html#a7c9543535c546df1c9c680f8dab956e5',1,'MUTF8_Tool_Internal::IsSame(const unsigned char(&amp;a)[N], const unsigned char(&amp;b)[M])'],['../namespaceMUTF8__Tool__Internal.html#ad864ebd57701e6bcf46ddcbc28f4db51',1,'MUTF8_Tool_Internal::IsSame(const std::array&lt; T, N &gt; &amp;a, const std::array&lt; T, M &gt; &amp;b)']]],
+  ['isshort_27',['IsShort',['../classNBT__Node.html#a7157a6e1967fd7f2b5576fb87420054c',1,'NBT_Node::IsShort()'],['../classNBT__Node__View.html#af53210ce1005613509394354f308d990',1,'NBT_Node_View::IsShort()']]],
+  ['isstring_28',['IsString',['../classNBT__Node.html#ab33efd22909082bdbbf56b49228fff8c',1,'NBT_Node::IsString()'],['../classNBT__Node__View.html#a8fcd06233df8347f8147fc55c050f0ca',1,'NBT_Node_View::IsString()']]],
+  ['isstringtag_29',['IsStringTag',['../classNBT__Type.html#a880769f561cc2874f9b6f6653945237e',1,'NBT_Type']]],
+  ['iszlib_30',['IsZlib',['../classNBT__IO.html#aac207e7431c4130f085b4e650b9e458c',1,'NBT_IO']]]
 ];

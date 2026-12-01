@@ -14,5 +14,10 @@ var MUTF8__Tool_8hpp =
     [ "MUTF8_Char_Type", "MUTF8__Tool_8hpp.html#a4d48b9e251b5b0d8e5d52223b4f457a9", null ],
     [ "MUTF8_String", "MUTF8__Tool_8hpp.html#a78846ce706400f1da719e5d4827b4a14", null ],
     [ "MUTF8_String_View", "MUTF8__Tool_8hpp.html#ad1137d8a91028471fb0b535b7c2d1099", null ],
-    [ "MUTF8_Tool_Internal::ToStringView", "namespaceMUTF8__Tool__Internal.html#a88e572a96e3736b5821cf29a1076ec7a", null ]
+    [ "MUTF8_Tool_Internal::IsSame", "namespaceMUTF8__Tool__Internal.html#ad864ebd57701e6bcf46ddcbc28f4db51", null ],
+    [ "MUTF8_Tool_Internal::IsSame", "namespaceMUTF8__Tool__Internal.html#a7c9543535c546df1c9c680f8dab956e5", null ],
+    [ "operator\"\"_mu8", "MUTF8__Tool_8hpp.html#afbafadb5bc0f7162c2d35748e4d783cb", null ],
+    [ "operator\"\"_mu8raw", "MUTF8__Tool_8hpp.html#a5d6581b46ea93036ecc3966968a766d0", null ],
+    [ "MUTF8_Tool_Internal::ToStringView", "namespaceMUTF8__Tool__Internal.html#a88e572a96e3736b5821cf29a1076ec7a", null ],
+    [ "MUTF8_Tool_Internal::kLiteralIsUTF8", "namespaceMUTF8__Tool__Internal.html#af6ee0a4433850223a0879f69a53efe6a", null ]
 ];

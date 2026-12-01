@@ -7,6 +7,7 @@ var NAVTREEINDEX0 =
 "MUTF8__Tool_8hpp.html#a39f90331bcda0f60cd03464db28bf2b5":[9,0,0,0,1,3],
 "MUTF8__Tool_8hpp.html#a4d48b9e251b5b0d8e5d52223b4f457a9":[9,0,0,0,1,11],
 "MUTF8__Tool_8hpp.html#a52277046c0a3d27c244d4d240b98bc6a":[9,0,0,0,1,8],
+"MUTF8__Tool_8hpp.html#a5d6581b46ea93036ecc3966968a766d0":[9,0,0,0,1,17],
 "MUTF8__Tool_8hpp.html#a604eb79d9d199f3b6f9e6437e6bd1527":[9,0,0,0,1,4],
 "MUTF8__Tool_8hpp.html#a78846ce706400f1da719e5d4827b4a14":[9,0,0,0,1,12],
 "MUTF8__Tool_8hpp.html#a8526a093c41ef050b10975e4887f4295":[9,0,0,0,1,9],
@@ -14,6 +15,7 @@ var NAVTREEINDEX0 =
 "MUTF8__Tool_8hpp.html#aad15a564d3829107774ffcf67d3fb361":[9,0,0,0,1,6],
 "MUTF8__Tool_8hpp.html#acab5b758ea4be7512271d1100917a846":[9,0,0,0,1,10],
 "MUTF8__Tool_8hpp.html#ad1137d8a91028471fb0b535b7c2d1099":[9,0,0,0,1,13],
+"MUTF8__Tool_8hpp.html#afbafadb5bc0f7162c2d35748e4d783cb":[9,0,0,0,1,16],
 "MUTF8__Tool_8hpp_source.html":[9,0,0,0,1],
 "NBT__All_8hpp.html":[9,0,0,0,2],
 "NBT__All_8hpp_source.html":[9,0,0,0,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX0 =
 "classNBT__Compound.html#ac1608a0c58243e1547981933e2686cb2":[8,0,5,33],
 "classNBT__Compound.html#ac1e7521b38db62fde2326e623aac32e5":[8,0,5,74],
 "classNBT__Compound.html#ac510b8758ecc4e8bd3db2f0e1d00f96e":[8,0,5,150],
-"classNBT__Compound.html#ac545e6bee9abc0736952f55aebedc5c6":[8,0,5,86],
-"classNBT__Compound.html#ac64db831dfdd22dc1916d3013e6dbb32":[8,0,5,123],
-"classNBT__Compound.html#ac76c6ab1e618c9adbea07cb779cc0cb1":[8,0,5,35]
+"classNBT__Compound.html#ac545e6bee9abc0736952f55aebedc5c6":[8,0,5,86]
 };

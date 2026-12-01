@@ -1,5 +1,7 @@
 var NAVTREEINDEX5 =
 {
+"functions_u.html":[8,3,0,18],
+"functions_v.html":[8,3,0,19],
 "functions_vars.html":[8,3,2],
 "functions_w.html":[8,3,0,20],
 "functions_~.html":[8,3,0,21],
@@ -18,10 +20,14 @@ var NAVTREEINDEX5 =
 "index.html#autotoc_md6":[4],
 "index.html#autotoc_md7":[5],
 "namespaceMUTF8__Tool__Internal.html":[6,0,0],
-"namespaceMUTF8__Tool__Internal.html#a88e572a96e3736b5821cf29a1076ec7a":[6,0,0,1],
+"namespaceMUTF8__Tool__Internal.html#a7c9543535c546df1c9c680f8dab956e5":[6,0,0,2],
+"namespaceMUTF8__Tool__Internal.html#a88e572a96e3736b5821cf29a1076ec7a":[6,0,0,3],
+"namespaceMUTF8__Tool__Internal.html#ad864ebd57701e6bcf46ddcbc28f4db51":[6,0,0,1],
+"namespaceMUTF8__Tool__Internal.html#af6ee0a4433850223a0879f69a53efe6a":[6,0,0,4],
 "namespaceNBT__String__Helper.html":[6,0,1],
 "namespacemembers.html":[6,1,0],
 "namespacemembers_func.html":[6,1,1],
+"namespacemembers_vars.html":[6,1,2],
 "namespaces.html":[6,0],
 "namespacestd.html":[6,0,2],
 "pages.html":[],

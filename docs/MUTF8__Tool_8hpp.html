@@ -156,6 +156,23 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
 <tr class="memitem:a88e572a96e3736b5821cf29a1076ec7a" id="r_a88e572a96e3736b5821cf29a1076ec7a"><td class="memTemplParams" colspan="2">template&lt;auto ArrayData, typename View_Type&gt; </td></tr>
 <tr class="memitem:a88e572a96e3736b5821cf29a1076ec7a template"><td class="memItemLeft">consteval View_Type&#160;</td><td class="memItemRight"><a class="el" href="namespaceMUTF8__Tool__Internal.html#a88e572a96e3736b5821cf29a1076ec7a">MUTF8_Tool_Internal::ToStringView</a> (void) noexcept</td></tr>
 <tr class="memdesc:a88e572a96e3736b5821cf29a1076ec7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">利用模板固化编译期求值函数返回的数组临时量  <br /></td></tr>
+<tr class="memitem:a7c9543535c546df1c9c680f8dab956e5" id="r_a7c9543535c546df1c9c680f8dab956e5"><td class="memTemplParams" colspan="2">template&lt;std::size_t N, std::size_t M&gt; </td></tr>
+<tr class="memitem:a7c9543535c546df1c9c680f8dab956e5 template"><td class="memItemLeft">consteval bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceMUTF8__Tool__Internal.html#a7c9543535c546df1c9c680f8dab956e5">MUTF8_Tool_Internal::IsSame</a> (const unsigned char(&amp;a)[N], const unsigned char(&amp;b)[M])</td></tr>
+<tr class="memdesc:a7c9543535c546df1c9c680f8dab956e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译期判断两个字符数组（通常为字符串字面量）是否完全一致  <br /></td></tr>
+<tr class="memitem:ad864ebd57701e6bcf46ddcbc28f4db51" id="r_ad864ebd57701e6bcf46ddcbc28f4db51"><td class="memTemplParams" colspan="2">template&lt;typename T, std::size_t N, std::size_t M&gt; </td></tr>
+<tr class="memitem:ad864ebd57701e6bcf46ddcbc28f4db51 template"><td class="memItemLeft">consteval bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceMUTF8__Tool__Internal.html#ad864ebd57701e6bcf46ddcbc28f4db51">MUTF8_Tool_Internal::IsSame</a> (const std::array&lt; T, N &gt; &amp;a, const std::array&lt; T, M &gt; &amp;b)</td></tr>
+<tr class="memdesc:ad864ebd57701e6bcf46ddcbc28f4db51"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译期判断两个 std::array 是否完全一致  <br /></td></tr>
+<tr class="memitem:a5d6581b46ea93036ecc3966968a766d0" id="r_a5d6581b46ea93036ecc3966968a766d0"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classMUTF8__Tool__Internal_1_1StringLiteral.html">MUTF8_Tool_Internal::StringLiteral</a> S&gt; </td></tr>
+<tr class="memitem:a5d6581b46ea93036ecc3966968a766d0 template"><td class="memItemLeft">consteval auto&#160;</td><td class="memItemRight"><a class="el" href="#a5d6581b46ea93036ecc3966968a766d0">operator&quot;&quot;_mu8raw</a> (void)</td></tr>
+<tr class="memdesc:a5d6581b46ea93036ecc3966968a766d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译期将字符串字面量转换为 MUTF-8 编码的定长数组  <br /></td></tr>
+<tr class="memitem:afbafadb5bc0f7162c2d35748e4d783cb" id="r_afbafadb5bc0f7162c2d35748e4d783cb"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classMUTF8__Tool__Internal_1_1StringLiteral.html">MUTF8_Tool_Internal::StringLiteral</a> S&gt; </td></tr>
+<tr class="memitem:afbafadb5bc0f7162c2d35748e4d783cb template"><td class="memItemLeft">consteval auto&#160;</td><td class="memItemRight"><a class="el" href="#afbafadb5bc0f7162c2d35748e4d783cb">operator&quot;&quot;_mu8</a> (void)</td></tr>
+<tr class="memdesc:afbafadb5bc0f7162c2d35748e4d783cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译期将字符串字面量转换为 MUTF-8 编码，并返回指向静态存储的字符串视图  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+变量</h2></td></tr>
+<tr class="memitem:af6ee0a4433850223a0879f69a53efe6a" id="r_af6ee0a4433850223a0879f69a53efe6a"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceMUTF8__Tool__Internal.html#af6ee0a4433850223a0879f69a53efe6a">MUTF8_Tool_Internal::kLiteralIsUTF8</a> = <a class="el" href="namespaceMUTF8__Tool__Internal.html#a7c9543535c546df1c9c680f8dab956e5">IsSame</a>(UCARR{ &quot;A\u00E9\u4E2D\U0001F600&quot; }, UCARR{ 0x41, 0xC3, 0xA9, 0xE4, 0xB8, 0xAD, 0xF0, 0x9F, 0x98, 0x80, 0x00 })</td></tr>
+<tr class="memdesc:af6ee0a4433850223a0879f69a53efe6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">探测当前编译器下 char 字符串字面量中的 Unicode 转义是否大概率按 UTF-8 编码  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>Java Modified-UTF-8工具集 </p>
@@ -175,7 +192,7 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
       </table>
 </div><div class="memdoc">
 <b>值:</b><div class="fragment"><div class="line"><a class="code hl_function" href="classMUTF8__Tool.html#a0d514d14bd3c9d3318e1b3ebc1a0c405">MUTF8_Tool&lt;&gt;::MU8ToU16</a>(mu8String)</div>
-<div class="ttc" id="aclassMUTF8__Tool_html_a0d514d14bd3c9d3318e1b3ebc1a0c405"><div class="ttname"><a href="classMUTF8__Tool.html#a0d514d14bd3c9d3318e1b3ebc1a0c405">MUTF8_Tool::MU8ToU16</a></div><div class="ttdeci">static std::basic_string&lt; U16T &gt; MU8ToU16(const MU8_String_View &amp;mu8String, size_t szReserve=0)</div><div class="ttdoc">获取M-UTF-8转换到UTF-16的字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1256</div></div>
+<div class="ttc" id="aclassMUTF8__Tool_html_a0d514d14bd3c9d3318e1b3ebc1a0c405"><div class="ttname"><a href="classMUTF8__Tool.html#a0d514d14bd3c9d3318e1b3ebc1a0c405">MUTF8_Tool::MU8ToU16</a></div><div class="ttdeci">static std::basic_string&lt; U16T &gt; MU8ToU16(const MU8_String_View &amp;mu8String, size_t szReserve=0)</div><div class="ttdoc">获取M-UTF-8转换到UTF-16的字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1319</div></div>
 </div><!-- fragment -->
 <p>M-UTF-8到UTF-16字符串转换的便捷宏 </p>
 <dl class="params"><dt>参数</dt><dd>
@@ -203,7 +220,7 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
       </table>
 </div><div class="memdoc">
 <b>值:</b><div class="fragment"><div class="line"><a class="code hl_function" href="classMUTF8__Tool.html#ad1cfe6dfe0f28a00041ff7e3253e3cc1">MUTF8_Tool&lt;&gt;::MU8ToU8</a>(mu8String)</div>
-<div class="ttc" id="aclassMUTF8__Tool_html_ad1cfe6dfe0f28a00041ff7e3253e3cc1"><div class="ttname"><a href="classMUTF8__Tool.html#ad1cfe6dfe0f28a00041ff7e3253e3cc1">MUTF8_Tool::MU8ToU8</a></div><div class="ttdeci">static std::basic_string&lt; U8T &gt; MU8ToU8(const MU8_String_View &amp;mu8String, size_t szReserve=0)</div><div class="ttdoc">获取M-UTF-8转换到UTF-8的字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1298</div></div>
+<div class="ttc" id="aclassMUTF8__Tool_html_ad1cfe6dfe0f28a00041ff7e3253e3cc1"><div class="ttname"><a href="classMUTF8__Tool.html#ad1cfe6dfe0f28a00041ff7e3253e3cc1">MUTF8_Tool::MU8ToU8</a></div><div class="ttdeci">static std::basic_string&lt; U8T &gt; MU8ToU8(const MU8_String_View &amp;mu8String, size_t szReserve=0)</div><div class="ttdoc">获取M-UTF-8转换到UTF-8的字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1361</div></div>
 </div><!-- fragment -->
 <p>M-UTF-8到UTF-8字符串转换的便捷宏 </p>
 <dl class="params"><dt>参数</dt><dd>
@@ -231,7 +248,7 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
       </table>
 </div><div class="memdoc">
 <b>值:</b><div class="fragment"><div class="line"><a class="code hl_function" href="classMUTF8__Tool.html#ac4cd30c08891b91522ede29df9ff4857">MUTF8_Tool&lt;&gt;::U16ToMU8</a>(u16String)</div>
-<div class="ttc" id="aclassMUTF8__Tool_html_ac4cd30c08891b91522ede29df9ff4857"><div class="ttname"><a href="classMUTF8__Tool.html#ac4cd30c08891b91522ede29df9ff4857">MUTF8_Tool::U16ToMU8</a></div><div class="ttdeci">static consteval MU8_String_View U16ToMU8(void)</div><div class="ttdoc">通过UTF-16字符串字面量，直接获得编译期的M-UTF-8静态字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1126</div></div>
+<div class="ttc" id="aclassMUTF8__Tool_html_ac4cd30c08891b91522ede29df9ff4857"><div class="ttname"><a href="classMUTF8__Tool.html#ac4cd30c08891b91522ede29df9ff4857">MUTF8_Tool::U16ToMU8</a></div><div class="ttdeci">static consteval MU8_String_View U16ToMU8(void)</div><div class="ttdoc">通过UTF-16字符串字面量，直接获得编译期的M-UTF-8静态字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1189</div></div>
 </div><!-- fragment -->
 <p>UTF-16到M-UTF-8字符串转换的便捷宏 </p>
 <dl class="params"><dt>参数</dt><dd>
@@ -259,7 +276,7 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
       </table>
 </div><div class="memdoc">
 <b>值:</b><div class="fragment"><div class="line">(<a class="code hl_function" href="classMUTF8__Tool.html#a3a7bc629c476e3f4885f184438b104cb">MUTF8_Tool&lt;&gt;::U16ToMU8Raw&lt;u16LiteralString&gt;</a>())</div>
-<div class="ttc" id="aclassMUTF8__Tool_html_a3a7bc629c476e3f4885f184438b104cb"><div class="ttname"><a href="classMUTF8__Tool.html#a3a7bc629c476e3f4885f184438b104cb">MUTF8_Tool::U16ToMU8Raw</a></div><div class="ttdeci">static consteval auto U16ToMU8Raw(void)</div><div class="ttdoc">通过UTF-16字符串字面量，直接获得编译期的M-UTF-8静态字符串数组</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1145</div></div>
+<div class="ttc" id="aclassMUTF8__Tool_html_a3a7bc629c476e3f4885f184438b104cb"><div class="ttname"><a href="classMUTF8__Tool.html#a3a7bc629c476e3f4885f184438b104cb">MUTF8_Tool::U16ToMU8Raw</a></div><div class="ttdeci">static consteval auto U16ToMU8Raw(void)</div><div class="ttdoc">通过UTF-16字符串字面量，直接获得编译期的M-UTF-8静态字符串数组</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1208</div></div>
 </div><!-- fragment -->
 <p>UTF-16字符串字面量到M-UTF-8静态字符串数组的编译期转换宏 </p>
 <dl class="params"><dt>参数</dt><dd>
@@ -316,7 +333,7 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
       </table>
 </div><div class="memdoc">
 <b>值:</b><div class="fragment"><div class="line"><a class="code hl_function" href="classMUTF8__Tool.html#a6ee397c113f8a476ae84bdac3a000452">MUTF8_Tool&lt;&gt;::U8ToMU8</a>(u8String)</div>
-<div class="ttc" id="aclassMUTF8__Tool_html_a6ee397c113f8a476ae84bdac3a000452"><div class="ttname"><a href="classMUTF8__Tool.html#a6ee397c113f8a476ae84bdac3a000452">MUTF8_Tool::U8ToMU8</a></div><div class="ttdeci">static consteval MU8_String_View U8ToMU8(void)</div><div class="ttdoc">通过UTF-8字符串字面量，直接获得编译期的M-UTF-8静态字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1202</div></div>
+<div class="ttc" id="aclassMUTF8__Tool_html_a6ee397c113f8a476ae84bdac3a000452"><div class="ttname"><a href="classMUTF8__Tool.html#a6ee397c113f8a476ae84bdac3a000452">MUTF8_Tool::U8ToMU8</a></div><div class="ttdeci">static consteval MU8_String_View U8ToMU8(void)</div><div class="ttdoc">通过UTF-8字符串字面量，直接获得编译期的M-UTF-8静态字符串</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1265</div></div>
 </div><!-- fragment -->
 <p>UTF-8到M-UTF-8字符串转换的便捷宏 </p>
 <dl class="params"><dt>参数</dt><dd>
@@ -344,7 +361,7 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
       </table>
 </div><div class="memdoc">
 <b>值:</b><div class="fragment"><div class="line">(<a class="code hl_function" href="classMUTF8__Tool.html#a2497946d8a7e6659fd4cc9d65daf1413">MUTF8_Tool&lt;&gt;::U8ToMU8Raw&lt;u8LiteralString&gt;</a>())</div>
-<div class="ttc" id="aclassMUTF8__Tool_html_a2497946d8a7e6659fd4cc9d65daf1413"><div class="ttname"><a href="classMUTF8__Tool.html#a2497946d8a7e6659fd4cc9d65daf1413">MUTF8_Tool::U8ToMU8Raw</a></div><div class="ttdeci">static consteval auto U8ToMU8Raw(void)</div><div class="ttdoc">通过UTF-8字符串字面量，直接获得编译期的M-UTF-8静态字符串数组</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1221</div></div>
+<div class="ttc" id="aclassMUTF8__Tool_html_a2497946d8a7e6659fd4cc9d65daf1413"><div class="ttname"><a href="classMUTF8__Tool.html#a2497946d8a7e6659fd4cc9d65daf1413">MUTF8_Tool::U8ToMU8Raw</a></div><div class="ttdeci">static consteval auto U8ToMU8Raw(void)</div><div class="ttdoc">通过UTF-8字符串字面量，直接获得编译期的M-UTF-8静态字符串数组</div><div class="ttdef"><b>定义</b> MUTF8_Tool.hpp:1284</div></div>
 </div><!-- fragment -->
 <p>UTF-8字符串字面量到M-UTF-8静态字符串数组的编译期转换宏 </p>
 <dl class="params"><dt>参数</dt><dd>
@@ -383,6 +400,101 @@ using&#160;</td><td class="memItemRight"><b>MUTF8_String_View</b> = std::basic_s
 </dl>
 <dl class="section return"><dt>返回</dt><dd>编译期生成的std::array存储的静态字符串数组固化后转化为的StringView（仅字符串视图，数据固化在全局常量区） </dd></dl>
 <dl class="section note"><dt>注解</dt><dd>在M-UTF-8中，任何字符串结尾\0都会被映射成0xC0 0x80，且保证串中不包含\0，所以一定程度上可以和C字符串（以\0结尾）兼容 </dd></dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">函数说明</h2>
+<a id="afbafadb5bc0f7162c2d35748e4d783cb" name="afbafadb5bc0f7162c2d35748e4d783cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbafadb5bc0f7162c2d35748e4d783cb">&#9670;&#160;</a></span>operator&quot;&quot;_mu8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="classMUTF8__Tool__Internal_1_1StringLiteral.html">MUTF8_Tool_Internal::StringLiteral</a> S&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto operator&quot;&quot;_mu8 </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel consteval">consteval</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>编译期将字符串字面量转换为 MUTF-8 编码，并返回指向静态存储的字符串视图 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">S</td><td>字符串字面量（由编译器通过 CTAD 构造为 MUTF8_Tool_Internal::StringLiteral） </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>MUTF-8 字符串视图，不含末尾的\0；底层数据固化为模板参数对象（静态存储期），可安全地保存、存入容器或跨作用域使用，不会悬空 </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>仅可在编译期求值（consteval）。按字面量前缀分派：<ul>
+<li>u8"..."：按 UTF-8 转换</li>
+<li>u"..." ：按 UTF-16 转换</li>
+<li>"..." ：按 UTF-8 转换，要求普通字面量编码为 UTF-8（MSVC 需 /utf-8），否则编译期报错</li>
+<li>其他前缀（U"..."、L"..."）不支持，编译期报错 </li>
+</ul>
+</dd>
+<dd>
+内容相同的字面量共享同一对象（[temp.param]） </dd></dl>
+<dl class="section warning"><dt>警告</dt><dd>MSVC 19.33（VS2022 17.3）之前的版本对类类型 NTTP 仅按字节判等，内容相同的 "..." 与 u8"..." 会错误地共用同一特化 <div class="fragment"><div class="line"><span class="keyword">constexpr</span> <span class="keyword">auto</span> sv = u8<span class="stringliteral">&quot;中文&quot;</span>_mu8; <span class="comment">// 可直接作为成员保存</span></div>
+</div><!-- fragment --> </dd></dl>
+
+</div>
+</div>
+<a id="a5d6581b46ea93036ecc3966968a766d0" name="a5d6581b46ea93036ecc3966968a766d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d6581b46ea93036ecc3966968a766d0">&#9670;&#160;</a></span>operator&quot;&quot;_mu8raw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;<a class="el" href="classMUTF8__Tool__Internal_1_1StringLiteral.html">MUTF8_Tool_Internal::StringLiteral</a> S&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto operator&quot;&quot;_mu8raw </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel consteval">consteval</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>编译期将字符串字面量转换为 MUTF-8 编码的定长数组 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">S</td><td>字符串字面量（由编译器通过 CTAD 构造为 MUTF8_Tool_Internal::StringLiteral） </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>std::array，长度为转换后 MUTF-8 字节数的精确值，不含末尾的 \0 </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>仅可在编译期求值（consteval）。按字面量前缀分派：<ul>
+<li>u8"..."：按 UTF-8 转换</li>
+<li>u"..." ：按 UTF-16 转换</li>
+<li>"..." ：按 UTF-8 转换，要求普通字面量编码为 UTF-8（MSVC 需 /utf-8），否则编译期报错</li>
+<li>其他前缀（U"..."、L"..."）不支持，编译期报错 </li>
+</ul>
+</dd>
+<dd>
+返回值为 prvalue，如需长期保存请拷贝到变量；若需要静态存储的视图，请使用 operator""_mu8 </dd></dl>
+<dl class="section warning"><dt>警告</dt><dd>MSVC 19.33（VS2022 17.3）之前的版本对类类型 NTTP 仅按字节判等，内容相同的 "..." 与 u8"..." 会错误地共用同一特化 <div class="fragment"><div class="line"><span class="keyword">constexpr</span> <span class="keyword">auto</span> a = u8<span class="stringliteral">&quot;中文&quot;</span>_mu8raw;</div>
+</div><!-- fragment --> </dd></dl>
 
 </div>
 </div>

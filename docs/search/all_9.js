@@ -43,11 +43,12 @@ var searchData=
   ['islooklike_5fnbt_5fvisitor_40',['IsLookLike_NBT_Visitor',['../conceptIsLookLike__NBT__Visitor.html',1,'']]],
   ['isnumerictag_41',['IsNumericTag',['../classNBT__Type.html#aafd30262d53d64fa3e9c0d72caaaca4b',1,'NBT_Type']]],
   ['isnumerictype_5fv_42',['IsNumericType_V',['../classNBT__Type.html#a133b229478ee9047158f6f99900b3d59',1,'NBT_Type']]],
-  ['isshort_43',['IsShort',['../classNBT__Node.html#a7157a6e1967fd7f2b5576fb87420054c',1,'NBT_Node::IsShort() const'],['../classNBT__Node.html#a861476ee69cb0f0f4af5ee5beb510479',1,'NBT_Node::IsShort(const NBT_Node &amp;node)'],['../classNBT__Node__View.html#af53210ce1005613509394354f308d990',1,'NBT_Node_View::IsShort() const'],['../classNBT__Node__View.html#a8ae139b323174f87d0a690e0a88becc9',1,'NBT_Node_View::IsShort(const NBT_Node_View &amp;node)']]],
-  ['isstring_44',['IsString',['../classNBT__Node.html#ab33efd22909082bdbbf56b49228fff8c',1,'NBT_Node::IsString() const'],['../classNBT__Node.html#a6f78f3973bc75cf1f2e7c9d4595efc9a',1,'NBT_Node::IsString(const NBT_Node &amp;node)'],['../classNBT__Node__View.html#a8fcd06233df8347f8147fc55c050f0ca',1,'NBT_Node_View::IsString() const'],['../classNBT__Node__View.html#abf59c51e65c6d33b1fe2cdaf1215699b',1,'NBT_Node_View::IsString(const NBT_Node_View &amp;node)']]],
-  ['isstringtag_45',['IsStringTag',['../classNBT__Type.html#a880769f561cc2874f9b6f6653945237e',1,'NBT_Type']]],
-  ['isstringtype_5fv_46',['IsStringType_V',['../classNBT__Type.html#a0c20f7e8573825530c8ba2a75b431b46',1,'NBT_Type']]],
-  ['isvalidtype_5fv_47',['IsValidType_V',['../classNBT__Type.html#a71dfa77059d0a3bd9a6190295ad400ca',1,'NBT_Type']]],
-  ['iszlib_48',['IsZlib',['../classNBT__IO.html#aac207e7431c4130f085b4e650b9e458c',1,'NBT_IO']]],
-  ['iterator_49',['Iterator',['../classNBT__Compound.html#a6ca96499b7d35ee33c3e4fe87bf1ad42',1,'NBT_Compound::Iterator'],['../classNBT__List.html#a584377e88d5519593caada85d37487c4',1,'NBT_List::Iterator']]]
+  ['issame_43',['IsSame',['../namespaceMUTF8__Tool__Internal.html#a7c9543535c546df1c9c680f8dab956e5',1,'MUTF8_Tool_Internal::IsSame(const unsigned char(&amp;a)[N], const unsigned char(&amp;b)[M])'],['../namespaceMUTF8__Tool__Internal.html#ad864ebd57701e6bcf46ddcbc28f4db51',1,'MUTF8_Tool_Internal::IsSame(const std::array&lt; T, N &gt; &amp;a, const std::array&lt; T, M &gt; &amp;b)']]],
+  ['isshort_44',['IsShort',['../classNBT__Node.html#a7157a6e1967fd7f2b5576fb87420054c',1,'NBT_Node::IsShort() const'],['../classNBT__Node.html#a861476ee69cb0f0f4af5ee5beb510479',1,'NBT_Node::IsShort(const NBT_Node &amp;node)'],['../classNBT__Node__View.html#af53210ce1005613509394354f308d990',1,'NBT_Node_View::IsShort() const'],['../classNBT__Node__View.html#a8ae139b323174f87d0a690e0a88becc9',1,'NBT_Node_View::IsShort(const NBT_Node_View &amp;node)']]],
+  ['isstring_45',['IsString',['../classNBT__Node.html#ab33efd22909082bdbbf56b49228fff8c',1,'NBT_Node::IsString() const'],['../classNBT__Node.html#a6f78f3973bc75cf1f2e7c9d4595efc9a',1,'NBT_Node::IsString(const NBT_Node &amp;node)'],['../classNBT__Node__View.html#a8fcd06233df8347f8147fc55c050f0ca',1,'NBT_Node_View::IsString() const'],['../classNBT__Node__View.html#abf59c51e65c6d33b1fe2cdaf1215699b',1,'NBT_Node_View::IsString(const NBT_Node_View &amp;node)']]],
+  ['isstringtag_46',['IsStringTag',['../classNBT__Type.html#a880769f561cc2874f9b6f6653945237e',1,'NBT_Type']]],
+  ['isstringtype_5fv_47',['IsStringType_V',['../classNBT__Type.html#a0c20f7e8573825530c8ba2a75b431b46',1,'NBT_Type']]],
+  ['isvalidtype_5fv_48',['IsValidType_V',['../classNBT__Type.html#a71dfa77059d0a3bd9a6190295ad400ca',1,'NBT_Type']]],
+  ['iszlib_49',['IsZlib',['../classNBT__IO.html#aac207e7431c4130f085b4e650b9e458c',1,'NBT_IO']]],
+  ['iterator_50',['Iterator',['../classNBT__Compound.html#a6ca96499b7d35ee33c3e4fe87bf1ad42',1,'NBT_Compound::Iterator'],['../classNBT__List.html#a584377e88d5519593caada85d37487c4',1,'NBT_List::Iterator']]]
 ];

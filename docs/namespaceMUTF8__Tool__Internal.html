@@ -106,11 +106,121 @@ $(function(){initNavTree('namespaceMUTF8__Tool__Internal.html','',''); });
 <tr class="memitem:a88e572a96e3736b5821cf29a1076ec7a" id="r_a88e572a96e3736b5821cf29a1076ec7a"><td class="memTemplParams" colspan="2">template&lt;auto ArrayData, typename View_Type&gt; </td></tr>
 <tr class="memitem:a88e572a96e3736b5821cf29a1076ec7a template"><td class="memItemLeft">consteval View_Type&#160;</td><td class="memItemRight"><a class="el" href="#a88e572a96e3736b5821cf29a1076ec7a">ToStringView</a> (void) noexcept</td></tr>
 <tr class="memdesc:a88e572a96e3736b5821cf29a1076ec7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">利用模板固化编译期求值函数返回的数组临时量  <br /></td></tr>
+<tr class="memitem:a7c9543535c546df1c9c680f8dab956e5" id="r_a7c9543535c546df1c9c680f8dab956e5"><td class="memTemplParams" colspan="2">template&lt;std::size_t N, std::size_t M&gt; </td></tr>
+<tr class="memitem:a7c9543535c546df1c9c680f8dab956e5 template"><td class="memItemLeft">consteval bool&#160;</td><td class="memItemRight"><a class="el" href="#a7c9543535c546df1c9c680f8dab956e5">IsSame</a> (const unsigned char(&amp;a)[N], const unsigned char(&amp;b)[M])</td></tr>
+<tr class="memdesc:a7c9543535c546df1c9c680f8dab956e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译期判断两个字符数组（通常为字符串字面量）是否完全一致  <br /></td></tr>
+<tr class="memitem:ad864ebd57701e6bcf46ddcbc28f4db51" id="r_ad864ebd57701e6bcf46ddcbc28f4db51"><td class="memTemplParams" colspan="2">template&lt;typename T, std::size_t N, std::size_t M&gt; </td></tr>
+<tr class="memitem:ad864ebd57701e6bcf46ddcbc28f4db51 template"><td class="memItemLeft">consteval bool&#160;</td><td class="memItemRight"><a class="el" href="#ad864ebd57701e6bcf46ddcbc28f4db51">IsSame</a> (const std::array&lt; T, N &gt; &amp;a, const std::array&lt; T, M &gt; &amp;b)</td></tr>
+<tr class="memdesc:ad864ebd57701e6bcf46ddcbc28f4db51"><td class="mdescLeft">&#160;</td><td class="mdescRight">编译期判断两个 std::array 是否完全一致  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+变量</h2></td></tr>
+<tr class="memitem:af6ee0a4433850223a0879f69a53efe6a" id="r_af6ee0a4433850223a0879f69a53efe6a"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#af6ee0a4433850223a0879f69a53efe6a">kLiteralIsUTF8</a> = <a class="el" href="#a7c9543535c546df1c9c680f8dab956e5">IsSame</a>(UCARR{ &quot;A\u00E9\u4E2D\U0001F600&quot; }, UCARR{ 0x41, 0xC3, 0xA9, 0xE4, 0xB8, 0xAD, 0xF0, 0x9F, 0x98, 0x80, 0x00 })</td></tr>
+<tr class="memdesc:af6ee0a4433850223a0879f69a53efe6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">探测当前编译器下 char 字符串字面量中的 Unicode 转义是否大概率按 UTF-8 编码  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>用于存放MUTF8_Tool使用的，无法存在于类内的辅助类 </p>
 <dl class="section note"><dt>注解</dt><dd>用户不应直接使用此内容 </dd></dl>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">函数说明</h2>
+<a id="ad864ebd57701e6bcf46ddcbc28f4db51" name="ad864ebd57701e6bcf46ddcbc28f4db51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad864ebd57701e6bcf46ddcbc28f4db51">&#9670;&#160;</a></span>IsSame() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, std::size_t N, std::size_t M&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MUTF8_Tool_Internal::IsSame </td>
+          <td>(</td>
+          <td class="paramtype">const std::array&lt; T, N &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::array&lt; T, M &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel consteval">consteval</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>编译期判断两个 std::array 是否完全一致 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>元素类型 </td></tr>
+    <tr><td class="paramname">N</td><td>第一个数组的长度 </td></tr>
+    <tr><td class="paramname">M</td><td>第二个数组的长度 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>第一个数组 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>第二个数组 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>两数组长度相同且逐元素相等时返回 true，否则返回 false </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>仅编译期求值 </dd></dl>
+
+</div>
+</div>
+<a id="a7c9543535c546df1c9c680f8dab956e5" name="a7c9543535c546df1c9c680f8dab956e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c9543535c546df1c9c680f8dab956e5">&#9670;&#160;</a></span>IsSame() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::size_t N, std::size_t M&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MUTF8_Tool_Internal::IsSame </td>
+          <td>(</td>
+          <td class="paramtype">const unsigned char(&amp;)</td>          <td class="paramname"><span class="paramname"><em>a</em></span>[N], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const unsigned char(&amp;)</td>          <td class="paramname"><span class="paramname"><em>b</em></span>[M]&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel consteval">consteval</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>编译期判断两个字符数组（通常为字符串字面量）是否完全一致 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>第一个数组的长度 </td></tr>
+    <tr><td class="paramname">M</td><td>第二个数组的长度 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">a</td><td>第一个数组 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">b</td><td>第二个数组 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>两数组长度相同且逐元素相等时返回 true，否则返回 false </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>仅编译期求值 </dd></dl>
+
+</div>
+</div>
 <a id="a88e572a96e3736b5821cf29a1076ec7a" name="a88e572a96e3736b5821cf29a1076ec7a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a88e572a96e3736b5821cf29a1076ec7a">&#9670;&#160;</a></span>ToStringView()</h2>
 
@@ -145,6 +255,32 @@ template&lt;auto ArrayData, typename View_Type&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>返回</dt><dd>保存编译期固化的字符数组作为的字符串视图 </dd></dl>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">变量说明</h2>
+<a id="af6ee0a4433850223a0879f69a53efe6a" name="af6ee0a4433850223a0879f69a53efe6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6ee0a4433850223a0879f69a53efe6a">&#9670;&#160;</a></span>kLiteralIsUTF8</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MUTF8_Tool_Internal::kLiteralIsUTF8 = <a class="el" href="#a7c9543535c546df1c9c680f8dab956e5">IsSame</a>(UCARR{ &quot;A\u00E9\u4E2D\U0001F600&quot; }, UCARR{ 0x41, 0xC3, 0xA9, 0xE4, 0xB8, 0xAD, 0xF0, 0x9F, 0x98, 0x80, 0x00 })</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>探测当前编译器下 char 字符串字面量中的 Unicode 转义是否大概率按 UTF-8 编码 </p>
+<dl class="section note"><dt>注解</dt><dd>执行字符集由实现定义，标准不保证为 UTF-8，此常量用于“大概率”判断。 探测方法：将 "A\u00E9\u4E2D\U0001F600" 与其 UTF-8 预期字节序列逐字节比较； 若完全一致，则基本可认为本编译器的窄字符串字面量为 UTF-8 编码。 </dd></dl>
 
 </div>
 </div>

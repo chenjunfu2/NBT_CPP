@@ -37,7 +37,8 @@ var NAVTREE =
       [ "命名空间列表", "namespaces.html", "namespaces_dup" ],
       [ "命名空间成员", "namespacemembers.html", [
         [ "全部", "namespacemembers.html", null ],
-        [ "函数", "namespacemembers_func.html", null ]
+        [ "函数", "namespacemembers_func.html", null ],
+        [ "变量", "namespacemembers_vars.html", null ]
       ] ]
     ] ],
     [ "概念", "concepts.html", "concepts" ],
@@ -70,11 +71,11 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "Compiler__Define_8h.html",
-"classNBT__Compound.html#ac7b04e2a29f2aaf1a58df147cfca3553",
-"classNBT__List.html#a7b5a52381e24222bedf4d2a58859f00e",
-"classNBT__Node.html#a73390c4a7ce3aee0189db027ef480cae",
-"classNBT__Node__View.html#ab73fea4f5fb346aa5acdc714718ca94e",
-"functions_vars.html"
+"classNBT__Compound.html#ac64db831dfdd22dc1916d3013e6dbb32",
+"classNBT__List.html#a789f87ab2dc63ef9ab6cf6112ce136d9",
+"classNBT__Node.html#a72bd51a4859b30085a198a257a6eb8b5",
+"classNBT__Node__View.html#ab6328630794beacd9d661e4810b804ef",
+"functions_u.html"
 ];
 
 var SYNCONMSG = '点击 关闭 面板同步';

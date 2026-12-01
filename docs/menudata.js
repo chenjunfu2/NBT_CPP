@@ -28,7 +28,8 @@ var menudata={children:[
 {text:"命名空间列表",url:"namespaces.html"},
 {text:"命名空间成员",url:"namespacemembers.html",children:[
 {text:"全部",url:"namespacemembers.html"},
-{text:"函数",url:"namespacemembers_func.html"}]}]},
+{text:"函数",url:"namespacemembers_func.html"},
+{text:"变量",url:"namespacemembers_vars.html"}]}]},
 {text:"概念",url:"concepts.html"},
 {text:"类",url:"annotated.html",children:[
 {text:"类列表",url:"annotated.html"},
