@@ -10,5 +10,6 @@ var searchData=
   ['long_7',['Long',['../classNBT__Type.html#a7f8ae2e6e2f87445d1e72f7e922ba053',1,'NBT_Type::Long'],['../NBT__TAG_8hpp.html#ada3a2766daa185b5461d684c766b4a2ea8394f0347c184cf156ac5924dccb773b',1,'Long:&#160;NBT_TAG.hpp']]],
   ['long_5fmax_8',['Long_Max',['../classNBT__Type.html#a90e7b887fc9d0fc605caac20c30c4f4c',1,'NBT_Type']]],
   ['long_5fmin_9',['Long_Min',['../classNBT__Type.html#af4de3bfa5483cc0c6eb0963afda375ef',1,'NBT_Type']]],
-  ['longarray_10',['LongArray',['../classNBT__Type.html#aa2c61028536166272869c3bbc91d3197',1,'NBT_Type::LongArray'],['../NBT__TAG_8hpp.html#ada3a2766daa185b5461d684c766b4a2ea8bbd125334fd7be70adc8c8819241053',1,'LongArray:&#160;NBT_TAG.hpp']]]
+  ['longarray_10',['LongArray',['../classNBT__Type.html#aa2c61028536166272869c3bbc91d3197',1,'NBT_Type::LongArray'],['../NBT__TAG_8hpp.html#ada3a2766daa185b5461d684c766b4a2ea8bbd125334fd7be70adc8c8819241053',1,'LongArray:&#160;NBT_TAG.hpp']]],
+  ['lowmask_11',['LowMask',['../classNBT__Endian.html#a65b97ec52ccef53d93b68033fef14401',1,'NBT_Endian']]]
 ];

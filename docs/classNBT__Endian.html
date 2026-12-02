@@ -104,7 +104,7 @@ $(function(){initNavTree('classNBT__Endian.html','','classNBT__Endian-members');
 <tr class="memdesc:ae23e97ecc7e7f9c335303d3ecae3e4aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前平台字节序是否是小端字节序  <br /></td></tr>
 <tr class="memitem:a99d9d182d58a381255170bb1e3a1fb2c" id="r_a99d9d182d58a381255170bb1e3a1fb2c"><td class="memItemLeft">static constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a99d9d182d58a381255170bb1e3a1fb2c">IsBigEndian</a> (void) noexcept</td></tr>
 <tr class="memdesc:a99d9d182d58a381255170bb1e3a1fb2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前平台字节序是否是大端字节序  <br /></td></tr>
-<tr class="memitem:ae3026110ebee4b02068755c511ca7f0b" id="r_ae3026110ebee4b02068755c511ca7f0b"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ae3026110ebee4b02068755c511ca7f0b" id="r_ae3026110ebee4b02068755c511ca7f0b"><td class="memTemplParams" colspan="2">template&lt;std::integral T&gt; </td></tr>
 <tr class="memitem:ae3026110ebee4b02068755c511ca7f0b template"><td class="memItemLeft">static constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#ae3026110ebee4b02068755c511ca7f0b">ByteSwapAny</a> (T data) noexcept</td></tr>
 <tr class="memdesc:ae3026110ebee4b02068755c511ca7f0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">颠倒字节序，需要整数字节数为2的倍数或字节数为1  <br /></td></tr>
 <tr class="memitem:a68933ecd2f92b56e25389fb9b6b45848" id="r_a68933ecd2f92b56e25389fb9b6b45848"><td class="memItemLeft">static uint16_t&#160;</td><td class="memItemRight"><a class="el" href="#a68933ecd2f92b56e25389fb9b6b45848">ByteSwap16</a> (uint16_t data) noexcept</td></tr>
@@ -128,6 +128,15 @@ $(function(){initNavTree('classNBT__Endian.html','','classNBT__Endian-members');
 <tr class="memitem:abccdfd80ea274ad448aacc291286ceaa" id="r_abccdfd80ea274ad448aacc291286ceaa"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:abccdfd80ea274ad448aacc291286ceaa template"><td class="memItemLeft">static T&#160;</td><td class="memItemRight"><a class="el" href="#abccdfd80ea274ad448aacc291286ceaa">LittleToNativeAny</a> (T data) noexcept</td></tr>
 <tr class="memdesc:abccdfd80ea274ad448aacc291286ceaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">从小端字节序转换到当前平台字节序，自动匹配位数  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:a65b97ec52ccef53d93b68033fef14401" id="r_a65b97ec52ccef53d93b68033fef14401"><td class="memTemplParams" colspan="2">template&lt;std::unsigned_integral UT, size_t S&gt; </td></tr>
+<tr class="memitem:a65b97ec52ccef53d93b68033fef14401 template"><td class="memItemLeft">static constexpr UT&#160;</td><td class="memItemRight"><a class="el" href="#a65b97ec52ccef53d93b68033fef14401">LowMask</a> = (UT)((UT)(~((UT)0)) / (UT)((UT)((UT)1 &lt;&lt; S) + (UT)1))</td></tr>
+<tr class="memdesc:a65b97ec52ccef53d93b68033fef14401"><td class="mdescLeft">&#160;</td><td class="mdescRight">低位交替掩码，每 2S 位为一周期：低 S 位为 1，高 S 位为 0  <br /></td></tr>
+<tr class="memitem:a196070066caef0c4d9bc5bcaa2c54907" id="r_a196070066caef0c4d9bc5bcaa2c54907"><td class="memTemplParams" colspan="2">template&lt;std::unsigned_integral UT, size_t S&gt; </td></tr>
+<tr class="memitem:a196070066caef0c4d9bc5bcaa2c54907 template"><td class="memItemLeft">static constexpr UT&#160;</td><td class="memItemRight"><a class="el" href="#a196070066caef0c4d9bc5bcaa2c54907">HighMask</a> = (UT)(~<a class="el" href="#a65b97ec52ccef53d93b68033fef14401">LowMask</a>&lt;UT, S&gt;)</td></tr>
+<tr class="memdesc:a196070066caef0c4d9bc5bcaa2c54907"><td class="mdescLeft">&#160;</td><td class="mdescRight">高位交替掩码，每 2S 位为一周期：低 S 位为 0，高 S 位为 1  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>用于处理大小端运算，根据实际平台字节序类型进行自动匹配 </p>
@@ -329,7 +338,7 @@ template&lt;typename T&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename T&gt; </div>
+template&lt;std::integral T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -548,6 +557,75 @@ template&lt;typename T&gt; </div>
 </dl>
 <dl class="section return"><dt>返回</dt><dd>小端字节序的值 </dd></dl>
 <dl class="section note"><dt>注解</dt><dd>如果平台字节序与小端相同，则返回值不变 </dd></dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">类成员变量说明</h2>
+<a id="a196070066caef0c4d9bc5bcaa2c54907" name="a196070066caef0c4d9bc5bcaa2c54907"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a196070066caef0c4d9bc5bcaa2c54907">&#9670;&#160;</a></span>HighMask</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::unsigned_integral UT, size_t S&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">UT NBT_Endian::HighMask = (UT)(~<a class="el" href="#a65b97ec52ccef53d93b68033fef14401">LowMask</a>&lt;UT, S&gt;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>高位交替掩码，每 2S 位为一周期：低 S 位为 0，高 S 位为 1 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">UT</td><td>无符号整数类型 </td></tr>
+    <tr><td class="paramname">S</td><td>交替步长，需满足 S &gt;= 1 且 2S 整除位宽 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>由 ~LowMask 得到 </dd></dl>
+
+</div>
+</div>
+<a id="a65b97ec52ccef53d93b68033fef14401" name="a65b97ec52ccef53d93b68033fef14401"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65b97ec52ccef53d93b68033fef14401">&#9670;&#160;</a></span>LowMask</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::unsigned_integral UT, size_t S&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">UT NBT_Endian::LowMask = (UT)((UT)(~((UT)0)) / (UT)((UT)((UT)1 &lt;&lt; S) + (UT)1))</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>低位交替掩码，每 2S 位为一周期：低 S 位为 1，高 S 位为 0 </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">UT</td><td>无符号整数类型 </td></tr>
+    <tr><td class="paramname">S</td><td>交替步长，需满足 S &gt;= 1 且 2S 整除位宽 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>注解</dt><dd>由 ~0 / (2^S + 1) 构造；要求 2S 整除位宽，否则高位不完整会导致溢出 </dd></dl>
 
 </div>
 </div>
