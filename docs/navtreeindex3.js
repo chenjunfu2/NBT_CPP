@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"classNBT__Node.html#a7232e665de164264f2d29dc181c0084b":[8,0,11,13],
 "classNBT__Node.html#a72bd51a4859b30085a198a257a6eb8b5":[8,0,11,114],
 "classNBT__Node.html#a72c20909a330fd99dcc786410d7d73d3":[8,0,11,35],
 "classNBT__Node.html#a73390c4a7ce3aee0189db027ef480cae":[8,0,11,72],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "classNBT__Node__View.html#aacf066752a2b536ecd235888046b1fc3":[8,0,12,137],
 "classNBT__Node__View.html#aae91c1947400e5dfb4368f6574cf51ea":[8,0,12,149],
 "classNBT__Node__View.html#aaee59d5efff20f655877514ef4c7a7a4":[8,0,12,20],
-"classNBT__Node__View.html#aafd14a7ac8776ad18619ca5fc552dbac":[8,0,12,33],
-"classNBT__Node__View.html#ab2eb441adf0a3147f472efda91e9d462":[8,0,12,114]
+"classNBT__Node__View.html#aafd14a7ac8776ad18619ca5fc552dbac":[8,0,12,33]
 };

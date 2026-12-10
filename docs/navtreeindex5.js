@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"functions_type.html":[8,3,3],
 "functions_u.html":[8,3,0,18],
 "functions_v.html":[8,3,0,19],
 "functions_vars.html":[8,3,2],
