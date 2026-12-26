@@ -151,7 +151,10 @@ public:
 		}
 		else
 		{
-			std::memcpy(pDst, pSrc, szCount * sizeof(char_type));
+			if (szCount != 0)
+			{
+				std::memcpy(pDst, pSrc, szCount * sizeof(char_type));
+			}
 			return pDst;
 		}
 	}
