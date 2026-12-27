@@ -24,6 +24,22 @@
 /// @file
 /// @brief IO工具集
 
+/// @brief 用于存放NBT_IO使用的，无法存在于类内的辅助内容
+namespace NBT_IO_Internal
+{
+/// @brief 可作为输入源的文件流约束（匹配 std::ifstream、std::fstream）
+template<typename T>
+concept ReadableStream =
+std::same_as<T, std::ifstream> ||
+std::same_as<T, std::fstream>;
+
+/// @brief 可作为输出目标的文件流约束（匹配 std::ofstream、std::fstream）
+template<typename T>
+concept WriteableStream =
+std::same_as<T, std::ofstream> ||
+std::same_as<T, std::fstream>;
+}
+
 /// @brief 用于提供nbt文件读写，解压与压缩功能
 class NBT_IO
 {
@@ -304,7 +320,7 @@ public:
 	/// @note 从流当前读取位置开始，读取到流末尾的全部数据。读取完成后流位置处于末尾。
 	/// 顺序容器必须存储字节流，内部的值类型大小必须为1，且必须可平凡拷贝。
 	/// 若流已处于失败状态（如已到 eof），tellg 会失败并返回 false。
-	template<typename T = std::vector<uint8_t>, typename IStream, typename InfoFunc = NBT_Print>
+	template<typename T = std::vector<uint8_t>, NBT_IO_Internal::ReadableStream IStream, typename InfoFunc = NBT_Print>
 	requires
 	(
 		sizeof(typename T::value_type) == 1 &&
@@ -378,7 +394,7 @@ public:
 	/// @return 写出是否成功
 	/// @note 从流当前写入位置开始写出。不负责打开/关闭流，由调用者管理。
 	/// 顺序容器必须存储字节流，内部的值类型大小必须为1，且必须可平凡拷贝。
-	template<typename T = std::vector<uint8_t>, typename OStream, typename InfoFunc = NBT_Print>
+	template<typename T = std::vector<uint8_t>, NBT_IO_Internal::WriteableStream OStream, typename InfoFunc = NBT_Print>
 	requires
 	(
 		sizeof(typename T::value_type) == 1 &&
