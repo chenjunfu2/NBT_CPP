@@ -1,0 +1,4 @@
+var structMUTF8__Tool__Internal_1_1MU8__String__View__Selector_3_01CharT_00_01CharT_00_01StringViewT_01_4 =
+[
+    [ "type", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector_3_01CharT_00_01CharT_00_01StringViewT_01_4.html#ab196069837a107c7fb324079407d2d73", null ]
+];

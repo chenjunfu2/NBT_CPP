@@ -1,6 +1,10 @@
 var MUTF8__Tool_8hpp =
 [
     [ "MUTF8_Tool_Internal::StringLiteral&lt; T, N &gt;", "classMUTF8__Tool__Internal_1_1StringLiteral.html", "classMUTF8__Tool__Internal_1_1StringLiteral" ],
+    [ "MUTF8_Tool_Internal::MU8_String_Selector&lt; MU8T, CharT, StringT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__Selector.html", "structMUTF8__Tool__Internal_1_1MU8__String__Selector" ],
+    [ "MUTF8_Tool_Internal::MU8_String_Selector&lt; CharT, CharT, StringT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__Selector_3_01CharT_00_01CharT_00_01StringT_01_4.html", "structMUTF8__Tool__Internal_1_1MU8__String__Selector_3_01CharT_00_01CharT_00_01StringT_01_4" ],
+    [ "MUTF8_Tool_Internal::MU8_String_View_Selector&lt; MU8T, CharT, StringViewT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector.html", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector" ],
+    [ "MUTF8_Tool_Internal::MU8_String_View_Selector&lt; CharT, CharT, StringViewT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector_3_01CharT_00_01CharT_00_01StringViewT_01_4.html", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector_3_01CharT_00_01CharT_00_01StringViewT_01_4" ],
     [ "MUTF8_Char_Traits&lt; MU8T &gt;", "structMUTF8__Char__Traits.html", null ],
     [ "MUTF8_Tool&lt; MU8T, U16T, U8T &gt;", "classMUTF8__Tool.html", "classMUTF8__Tool" ],
     [ "MU8CV2U16", "MUTF8__Tool_8hpp.html#a39f90331bcda0f60cd03464db28bf2b5", null ],

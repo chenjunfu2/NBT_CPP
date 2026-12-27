@@ -20,6 +20,10 @@ var hierarchy =
     [ "List", null, [
       [ "NBT_List< List >", "classNBT__List.html", null ]
     ] ],
+    [ "MUTF8_Tool_Internal::MU8_String_Selector&lt; MU8T, CharT, StringT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__Selector.html", null ],
+    [ "MUTF8_Tool_Internal::MU8_String_Selector&lt; CharT, CharT, StringT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__Selector_3_01CharT_00_01CharT_00_01StringT_01_4.html", null ],
+    [ "MUTF8_Tool_Internal::MU8_String_View_Selector&lt; MU8T, CharT, StringViewT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector.html", null ],
+    [ "MUTF8_Tool_Internal::MU8_String_View_Selector&lt; CharT, CharT, StringViewT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector_3_01CharT_00_01CharT_00_01StringViewT_01_4.html", null ],
     [ "MUTF8_Char_Traits&lt; MU8T &gt;", "structMUTF8__Char__Traits.html", null ],
     [ "MUTF8_String", null, [
       [ "NBT_String< MUTF8_String, MUTF8_String_View >", "classNBT__String.html", null ]

@@ -242,6 +242,13 @@ Public 成员函数</h2></td></tr>
 <tr class="memitem:ac1608a0c58243e1547981933e2686cb2" id="r_ac1608a0c58243e1547981933e2686cb2"><td class="memTemplParams" colspan="2">template&lt;typename Predicate&gt; </td></tr>
 <tr class="memitem:ac1608a0c58243e1547981933e2686cb2 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac1608a0c58243e1547981933e2686cb2">ContainsIf</a> (Predicate pred) const noexcept</td></tr>
 <tr class="memdesc:ac1608a0c58243e1547981933e2686cb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用谓词检查是否存在满足条件的元素  <br /></td></tr>
+<tr class="memitem:ab78c8aa191e351429a6a2129ab5bf3f7" id="r_ab78c8aa191e351429a6a2129ab5bf3f7"><td class="memItemLeft"><a class="el" href="#afd40f216e5fa9b83a451f0758bc4d50b">Node_Type</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab78c8aa191e351429a6a2129ab5bf3f7">Extract</a> (<a class="el" href="#aadd7039313ae12716d267d95b81f6cad">Const_Iterator</a> position)</td></tr>
+<tr class="memdesc:ab78c8aa191e351429a6a2129ab5bf3f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">从容器中提取指定位置的节点  <br /></td></tr>
+<tr class="memitem:aa1384e7b84b4f431bd70aaa41890f802" id="r_aa1384e7b84b4f431bd70aaa41890f802"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="conceptNBT__String__Helper_1_1Is__NBT__String__Or__View.html">NBT_String_Helper::Is_NBT_String_Or_View</a> K&gt; </td></tr>
+<tr class="memitem:aa1384e7b84b4f431bd70aaa41890f802 template"><td class="memItemLeft"><a class="el" href="#afd40f216e5fa9b83a451f0758bc4d50b">Node_Type</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa1384e7b84b4f431bd70aaa41890f802">Extract</a> (const K &amp;sKey)</td></tr>
+<tr class="memdesc:aa1384e7b84b4f431bd70aaa41890f802"><td class="mdescLeft">&#160;</td><td class="mdescRight">从容器中提取指定键的节点（透明查找）  <br /></td></tr>
+<tr class="memitem:a51c4f29b9bf8b85efadd5c1001cbb760" id="r_a51c4f29b9bf8b85efadd5c1001cbb760"><td class="memItemLeft"><a class="el" href="#a98ca551d8f86dd6d3f13f8c42f8b112a">Insert_Return_Type</a>&#160;</td><td class="memItemRight"><a class="el" href="#a51c4f29b9bf8b85efadd5c1001cbb760">Insert</a> (<a class="el" href="#afd40f216e5fa9b83a451f0758bc4d50b">Node_Type</a> &amp;&amp;nh)</td></tr>
+<tr class="memdesc:a51c4f29b9bf8b85efadd5c1001cbb760"><td class="mdescLeft">&#160;</td><td class="mdescRight">将节点句柄插入容器  <br /></td></tr>
 <tr id="pub-methods-0" class="groupHeader"><td colspan="2"><div class="groupHeader">针对每种类型提供一个方便使用的函数，由宏批量生成</div></td></tr>
 <tr><td colspan="2" class="ititle"><div class="groupText"><p>具体作用说明：</p>
 <ul>
@@ -1509,6 +1516,89 @@ template&lt;typename Compound&gt; </div>
 
 <p>检查容器是否为空 </p>
 <dl class="section return"><dt>返回</dt><dd>如果容器为空返回true，否则返回false </dd></dl>
+
+</div>
+</div>
+<a id="aa1384e7b84b4f431bd70aaa41890f802" name="aa1384e7b84b4f431bd70aaa41890f802"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1384e7b84b4f431bd70aaa41890f802">&#9670;&#160;</a></span>Extract() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Compound&gt; </div>
+<div class="memtemplate">
+template&lt;<a class="el" href="conceptNBT__String__Helper_1_1Is__NBT__String__Or__View.html">NBT_String_Helper::Is_NBT_String_Or_View</a> K&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#afd40f216e5fa9b83a451f0758bc4d50b">Node_Type</a> <a class="el" href="classNBT__Compound.html">NBT_Compound</a>&lt; Compound &gt;::Extract </td>
+          <td>(</td>
+          <td class="paramtype">const K &amp;</td>          <td class="paramname"><span class="paramname"><em>sKey</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>从容器中提取指定键的节点（透明查找） </p>
+<dl class="tparams"><dt>模板参数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">K</td><td>标签名类型，必须满足Is_NBT_String_Or_View约束 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">sKey</td><td>要提取的键 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>拥有被提取节点所有权的节点句柄；若键不存在，返回空的 node_type </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>通过透明 find 定位后再提取，避免临时 key_type 构造。 节点被提取后从容器中移除，但其内存不被释放。 </dd></dl>
+
+</div>
+</div>
+<a id="ab78c8aa191e351429a6a2129ab5bf3f7" name="ab78c8aa191e351429a6a2129ab5bf3f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab78c8aa191e351429a6a2129ab5bf3f7">&#9670;&#160;</a></span>Extract() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Compound&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#afd40f216e5fa9b83a451f0758bc4d50b">Node_Type</a> <a class="el" href="classNBT__Compound.html">NBT_Compound</a>&lt; Compound &gt;::Extract </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#aadd7039313ae12716d267d95b81f6cad">Const_Iterator</a></td>          <td class="paramname"><span class="paramname"><em>position</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>从容器中提取指定位置的节点 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">position</td><td>指向要提取元素的常量迭代器 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>拥有被提取节点所有权的节点句柄（node_type） </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>节点被提取后从容器中移除，但其内存不被释放。 可用于修改键后重新插入，无需任何拷贝或移动。 </dd></dl>
+<dl class="section warning"><dt>警告</dt><dd>若 position == end()，行为未定义。 </dd></dl>
 
 </div>
 </div>
@@ -4092,6 +4182,48 @@ template&lt;<a class="el" href="conceptNBT__String__Helper_1_1Is__NBT__String__O
 
 </div>
 </div>
+<a id="a51c4f29b9bf8b85efadd5c1001cbb760" name="a51c4f29b9bf8b85efadd5c1001cbb760"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51c4f29b9bf8b85efadd5c1001cbb760">&#9670;&#160;</a></span>Insert()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Compound&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a98ca551d8f86dd6d3f13f8c42f8b112a">Insert_Return_Type</a> <a class="el" href="classNBT__Compound.html">NBT_Compound</a>&lt; Compound &gt;::Insert </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#afd40f216e5fa9b83a451f0758bc4d50b">Node_Type</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>nh</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>将节点句柄插入容器 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nh</td><td>要插入的节点句柄（右值引用，所有权被转移） </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>insert_return_type：<ul>
+<li>插入成功：inserted 为 true，position 指向新元素，node 为空</li>
+<li>键冲突：inserted 为 false，position 指向已存在的元素，node 退回原句柄</li>
+<li>nh 为空：inserted 为 false，position 为 end()，node 为空 </li>
+</ul>
+</dd></dl>
+<dl class="section note"><dt>注解</dt><dd>若插入失败，nh 的所有权通过返回值的 node 成员退回，可据此决定丢弃或改键重试。 分配器必须与目标容器一致，否则行为未定义。 </dd></dl>
+
+</div>
+</div>
 <a id="a1bd3c4313c8ec76749efa877cb7ba0ff" name="a1bd3c4313c8ec76749efa877cb7ba0ff"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1bd3c4313c8ec76749efa877cb7ba0ff">&#9670;&#160;</a></span>KeySortIt() <span class="overload">[1/2]</span></h2>
 
@@ -4204,7 +4336,7 @@ template&lt;typename Compound&gt; </div>
   </table>
   </dd>
 </dl>
-<dl class="section note"><dt>注解</dt><dd>将源对象的所有键值对合并到当前对象，重复的键不会被覆盖， 具体行为请参考std::unordered_map对于merge的说明 </dd></dl>
+<dl class="section note"><dt>注解</dt><dd>将源对象的所有键值对合并到当前对象，重复的键不会被覆盖， 具体行为请参考std::unordered_map对于insert的说明 </dd></dl>
 
 </div>
 </div>

@@ -1,7 +1,11 @@
 var annotated_dup =
 [
     [ "MUTF8_Tool_Internal", "namespaceMUTF8__Tool__Internal.html", [
-      [ "StringLiteral", "classMUTF8__Tool__Internal_1_1StringLiteral.html", "classMUTF8__Tool__Internal_1_1StringLiteral" ]
+      [ "StringLiteral", "classMUTF8__Tool__Internal_1_1StringLiteral.html", "classMUTF8__Tool__Internal_1_1StringLiteral" ],
+      [ "MU8_String_Selector", "structMUTF8__Tool__Internal_1_1MU8__String__Selector.html", "structMUTF8__Tool__Internal_1_1MU8__String__Selector" ],
+      [ "MU8_String_Selector&lt; CharT, CharT, StringT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__Selector_3_01CharT_00_01CharT_00_01StringT_01_4.html", "structMUTF8__Tool__Internal_1_1MU8__String__Selector_3_01CharT_00_01CharT_00_01StringT_01_4" ],
+      [ "MU8_String_View_Selector", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector.html", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector" ],
+      [ "MU8_String_View_Selector&lt; CharT, CharT, StringViewT &gt;", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector_3_01CharT_00_01CharT_00_01StringViewT_01_4.html", "structMUTF8__Tool__Internal_1_1MU8__String__View__Selector_3_01CharT_00_01CharT_00_01StringViewT_01_4" ]
     ] ],
     [ "std", "namespacestd.html", [
       [ "hash&lt; NBT_String&lt; String, StringView &gt; &gt;", "structstd_1_1hash_3_01NBT__String_3_01String_00_01StringView_01_4_01_4.html", "structstd_1_1hash_3_01NBT__String_3_01String_00_01StringView_01_4_01_4" ],
