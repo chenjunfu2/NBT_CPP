@@ -388,9 +388,9 @@ public:
 	using U8_T = U8T;
 
 	/// @brief 根据实际MU8T类型决定使用特化版的MUTF8字符串类型还是标准库字符串类型
-	using MU8_String = MUTF8_Tool_Internal::MU8_String_Selector<MU8T, MUTF8_Char_Type, MUTF8_String>;
+	using MU8_String = MUTF8_Tool_Internal::MU8_String_Selector<MU8T, MUTF8_Char_Type, MUTF8_String>::type;
 	/// @brief 根据实际MU8T类型决定使用特化版的MUTF8字符串视图类型还是标准库字符串视图类型
-	using MU8_String_View = MUTF8_Tool_Internal::MU8_String_View_Selector<MU8T, MUTF8_Char_Type, MUTF8_String_View>;
+	using MU8_String_View = MUTF8_Tool_Internal::MU8_String_View_Selector<MU8T, MUTF8_Char_Type, MUTF8_String_View>::type;
 
 private:
 	//来点魔法类，伪装成basic string，在插入的时候进行数据长度计数，忽略插入的数据，最后转换为size_t长度
