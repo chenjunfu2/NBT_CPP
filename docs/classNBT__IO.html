@@ -119,9 +119,9 @@ $(function(){initNavTree('classNBT__IO.html','','classNBT__IO-members'); });
 <tr class="memitem:af5fe29aae92738abfe01eb95db2277d6" id="r_af5fe29aae92738abfe01eb95db2277d6"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Print&gt; </td></tr>
 <tr class="memitem:af5fe29aae92738abfe01eb95db2277d6 template"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#af5fe29aae92738abfe01eb95db2277d6">WriteFile</a> (FILE *pFile, const T &amp;tData, InfoFunc funcInfo=InfoFunc{}) noexcept</td></tr>
 <tr class="memdesc:af5fe29aae92738abfe01eb95db2277d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">将任意顺序容器的字节流数据写出到 FILE* 中  <br /></td></tr>
-<tr class="memitem:aec7b1c8ad355c149758eba6cdcfaff5a" id="r_aec7b1c8ad355c149758eba6cdcfaff5a"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Print&gt; </td></tr>
-<tr class="memitem:aec7b1c8ad355c149758eba6cdcfaff5a template"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aec7b1c8ad355c149758eba6cdcfaff5a">WriteFileExclusive</a> (const std::filesystem::path &amp;pathFileName, const T &amp;tData, InfoFunc funcInfo=InfoFunc{}) noexcept</td></tr>
-<tr class="memdesc:aec7b1c8ad355c149758eba6cdcfaff5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占创建文件并写出字节流数据，若文件已存在则失败  <br /></td></tr>
+<tr class="memitem:a50bfe73843693d42bcccb1668b3924c9" id="r_a50bfe73843693d42bcccb1668b3924c9"><td class="memTemplParams" colspan="2">template&lt;bool bDeleteOnWriteFail = true, typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Print&gt; </td></tr>
+<tr class="memitem:a50bfe73843693d42bcccb1668b3924c9 template"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a50bfe73843693d42bcccb1668b3924c9">WriteFileExclusive</a> (const std::filesystem::path &amp;pathFileName, const T &amp;tData, InfoFunc funcInfo=InfoFunc{}) noexcept</td></tr>
+<tr class="memdesc:a50bfe73843693d42bcccb1668b3924c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">独占创建文件并写出字节流数据，若文件已存在则失败  <br /></td></tr>
 <tr class="memitem:a9b0b11d352e2d123a518db2da48c6abe" id="r_a9b0b11d352e2d123a518db2da48c6abe"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Print&gt; </td></tr>
 <tr class="memitem:a9b0b11d352e2d123a518db2da48c6abe template"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a9b0b11d352e2d123a518db2da48c6abe">WriteFile</a> (const std::filesystem::path &amp;pathFileName, const T &amp;tData, InfoFunc funcInfo=InfoFunc{}) noexcept</td></tr>
 <tr class="memdesc:a9b0b11d352e2d123a518db2da48c6abe"><td class="mdescLeft">&#160;</td><td class="mdescRight">从任意顺序容器写出字节流数据到指定文件名的文件中  <br /></td></tr>
@@ -863,13 +863,13 @@ template&lt;typename T = std::vector&lt;uint8_t&gt;, <a class="el" href="concept
 
 </div>
 </div>
-<a id="aec7b1c8ad355c149758eba6cdcfaff5a" name="aec7b1c8ad355c149758eba6cdcfaff5a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aec7b1c8ad355c149758eba6cdcfaff5a">&#9670;&#160;</a></span>WriteFileExclusive()</h2>
+<a id="a50bfe73843693d42bcccb1668b3924c9" name="a50bfe73843693d42bcccb1668b3924c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a50bfe73843693d42bcccb1668b3924c9">&#9670;&#160;</a></span>WriteFileExclusive()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Print&gt; </div>
+template&lt;bool bDeleteOnWriteFail = true, typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Print&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -900,6 +900,7 @@ template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Pri
 <p>独占创建文件并写出字节流数据，若文件已存在则失败 </p>
 <dl class="tparams"><dt>模板参数</dt><dd>
   <table class="tparams">
+    <tr><td class="paramname">bDeleteOnWriteFail</td><td>写入失败时是否删除本次创建的文件 </td></tr>
     <tr><td class="paramname">T</td><td>任意顺序容器类型 </td></tr>
     <tr><td class="paramname">InfoFunc</td><td>打印异常信息的仿函数类型 </td></tr>
   </table>
