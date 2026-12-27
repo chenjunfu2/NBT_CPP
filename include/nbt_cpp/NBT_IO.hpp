@@ -522,6 +522,7 @@ public:
 		return true;
 	}
 
+
 	/// @brief 将任意顺序容器的字节流数据写出到 FILE* 中
 	/// @tparam T 任意顺序容器类型
 	/// @tparam InfoFunc 打印异常信息的仿函数类型
@@ -555,6 +556,7 @@ public:
 
 		return true;
 	}
+
 
 	/// @brief 独占创建文件并写出字节流数据，若文件已存在则失败
 	/// @tparam T 任意顺序容器类型
@@ -609,6 +611,7 @@ public:
 
 		return bRet;
 	}
+
 
 	/// @brief 从任意顺序容器写出字节流数据到指定文件名的文件中
 	/// @tparam T 任意顺序容器类型
