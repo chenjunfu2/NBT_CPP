@@ -125,7 +125,7 @@ namespace MUTF8_Tool_Internal
 	template<typename MU8T, typename CharT, typename StringT>
 	struct MU8_String_Selector
 	{
-		using type = std::basic_string<MU8T>;
+		using type = std::basic_string<MU8T>;///< 结果类型：MU8T 与 CharT 不同时为 basic_string<MU8T>
 	};
 
 	/// @brief MU8_String_Selector 的偏特化，当 MUTF-8 字符类型与源字符类型一致时选择源字符串类型
@@ -135,7 +135,7 @@ namespace MUTF8_Tool_Internal
 	template<typename CharT, typename StringT>
 	struct MU8_String_Selector<CharT, CharT, StringT>
 	{
-		using type = StringT;
+		using type = StringT;///< 结果类型：MU8T 与 CharT 一致时为源字符串类型
 	};
 
 	/// @brief 根据 MUTF-8 字符类型与源字符类型选择字符串视图类型
@@ -146,7 +146,7 @@ namespace MUTF8_Tool_Internal
 	template<typename MU8T, typename CharT, typename StringViewT>
 	struct MU8_String_View_Selector
 	{
-		using type = std::basic_string_view<MU8T>;
+		using type = std::basic_string_view<MU8T>;///< 结果类型：MU8T 与 CharT 不同时为 basic_string_view<MU8T>
 	};
 
 	/// @brief MU8_String_View_Selector 的偏特化，当 MUTF-8 字符类型与源字符类型一致时选择源字符串视图类型
@@ -156,7 +156,7 @@ namespace MUTF8_Tool_Internal
 	template<typename CharT, typename StringViewT>
 	struct MU8_String_View_Selector<CharT, CharT, StringViewT>
 	{
-		using type = StringViewT;
+		using type = StringViewT;///< 结果类型：MU8T 与 CharT 一致时为源字符串类型
 	};
 }
 
