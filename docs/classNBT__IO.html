@@ -107,10 +107,10 @@ $(function(){initNavTree('classNBT__IO.html','','classNBT__IO-members'); });
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
-<tr class="memitem:ae7cdbfc207bf037165c585e2b286b3c1" id="r_ae7cdbfc207bf037165c585e2b286b3c1"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, typename IStream, typename InfoFunc = NBT_Print&gt; </td></tr>
+<tr class="memitem:ae7cdbfc207bf037165c585e2b286b3c1" id="r_ae7cdbfc207bf037165c585e2b286b3c1"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, <a class="el" href="conceptNBT__IO__Internal_1_1ReadableStream.html">NBT_IO_Internal::ReadableStream</a> IStream, typename InfoFunc = NBT_Print&gt; </td></tr>
 <tr class="memitem:ae7cdbfc207bf037165c585e2b286b3c1 template"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ae7cdbfc207bf037165c585e2b286b3c1">ReadFile</a> (IStream &amp;fRead, T &amp;tData, InfoFunc funcInfo=InfoFunc{}) noexcept</td></tr>
 <tr class="memdesc:ae7cdbfc207bf037165c585e2b286b3c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">从输入流读取字节流数据到任意顺序容器中  <br /></td></tr>
-<tr class="memitem:accf323952181190bddcc686364e434c6" id="r_accf323952181190bddcc686364e434c6"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, typename OStream, typename InfoFunc = NBT_Print&gt; </td></tr>
+<tr class="memitem:accf323952181190bddcc686364e434c6" id="r_accf323952181190bddcc686364e434c6"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, <a class="el" href="conceptNBT__IO__Internal_1_1WriteableStream.html">NBT_IO_Internal::WriteableStream</a> OStream, typename InfoFunc = NBT_Print&gt; </td></tr>
 <tr class="memitem:accf323952181190bddcc686364e434c6 template"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#accf323952181190bddcc686364e434c6">WriteFile</a> (OStream &amp;fWrite, const T &amp;tData, InfoFunc funcInfo=InfoFunc{}) noexcept</td></tr>
 <tr class="memdesc:accf323952181190bddcc686364e434c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">将任意顺序容器的字节流数据写出到输出流中  <br /></td></tr>
 <tr class="memitem:a64093e3923cfdab9686b11f40c87a5a8" id="r_a64093e3923cfdab9686b11f40c87a5a8"><td class="memTemplParams" colspan="2">template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Print&gt; </td></tr>
@@ -647,7 +647,7 @@ template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Pri
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename T = std::vector&lt;uint8_t&gt;, typename IStream, typename InfoFunc = NBT_Print&gt; </div>
+template&lt;typename T = std::vector&lt;uint8_t&gt;, <a class="el" href="conceptNBT__IO__Internal_1_1ReadableStream.html">NBT_IO_Internal::ReadableStream</a> IStream, typename InfoFunc = NBT_Print&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -813,7 +813,7 @@ template&lt;typename T = std::vector&lt;uint8_t&gt;, typename InfoFunc = NBT_Pri
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename T = std::vector&lt;uint8_t&gt;, typename OStream, typename InfoFunc = NBT_Print&gt; </div>
+template&lt;typename T = std::vector&lt;uint8_t&gt;, <a class="el" href="conceptNBT__IO__Internal_1_1WriteableStream.html">NBT_IO_Internal::WriteableStream</a> OStream, typename InfoFunc = NBT_Print&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">

@@ -12,7 +12,7 @@ var indexSectionsWithContent =
   9: "gi",
   10: "cmtu",
   11: "chn与以使包可库注",
-  12: "i"
+  12: "irw"
 };
 
 var indexSectionNames =

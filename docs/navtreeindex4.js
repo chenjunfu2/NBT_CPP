@@ -202,9 +202,13 @@ var NAVTREEINDEX4 =
 "classNBT__Visitor__Collector.html#af676ff3bfe0dd57e0ffd9da8d57c354c":[8,0,23,2],
 "classNBT__Writer.html":[8,0,24],
 "classes.html":[8,1],
-"conceptIsLookLike__NBT__Visitor.html":[7,1],
-"conceptNBT__String__Helper_1_1Is__NBT__String__Or__View.html":[6,0,1,0],
-"conceptNBT__String__Helper_1_1Is__NBT__String__Or__View.html":[7,0,0],
+"conceptIsLookLike__NBT__Visitor.html":[7,2],
+"conceptNBT__IO__Internal_1_1ReadableStream.html":[6,0,1,0],
+"conceptNBT__IO__Internal_1_1ReadableStream.html":[7,0,0],
+"conceptNBT__IO__Internal_1_1WriteableStream.html":[6,0,1,1],
+"conceptNBT__IO__Internal_1_1WriteableStream.html":[7,0,1],
+"conceptNBT__String__Helper_1_1Is__NBT__String__Or__View.html":[6,0,2,0],
+"conceptNBT__String__Helper_1_1Is__NBT__String__Or__View.html":[7,1,0],
 "concepts.html":[7],
 "dir_31f767c73704db5ac2840b94bdd64c51.html":[9,0,0,0],
 "dir_d44c64559bbebec7f509842c48db8b23.html":[9,0,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX4 =
 "functions_i.html":[8,3,0,8],
 "functions_k.html":[8,3,0,9],
 "functions_l.html":[8,3,0,10],
-"functions_m.html":[8,3,0,11],
-"functions_n.html":[8,3,0,12],
-"functions_o.html":[8,3,0,13],
-"functions_p.html":[8,3,0,14],
-"functions_r.html":[8,3,0,15]
+"functions_m.html":[8,3,0,11]
 };
